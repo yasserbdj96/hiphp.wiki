@@ -1,5 +1,5 @@
 <img align="right" height="200" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/install/hiphp.png" alt="hiphp by yasserbdj96">
-<h1>hiphp for control php websites.</h1>
+<h2>hiphp for control php websites.</h2>
 <p>hiphp is BackDoor to control php based sites and hiphp can be controlled by sending commands, files and tokens to the site using http/https protocol. After copying HIPHP_HOLE_CODE and placing it in any php file on the target website, you will have permissions to enter it and read all files, delete, download and even upload new files to it. Hiphp also enables you to connect to ".onion" sites. Also, this back door is password protected.</p>
 
 [![Test on Ubuntu latest](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-linux.yml/badge.svg)](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-linux.yml)
@@ -19,7 +19,7 @@
     <img src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/screenshot/how_hiphp_works.png" alt="hiphp by yasserbdj96">
 </div>
 
-<h2>You can use this version of the project as:</h2>
+<h2>How do you use this version of the project?</h2>
 [✓] Command line interface CLI.<br>
 [✓] Graphical user interface GUI (beta).<br>
 [✓] Python Module.<br>
@@ -30,7 +30,7 @@
 * python3<br>
 * php
 
-<h2>Requirements</h2>
+<h2>Requirements:</h2>
 [✓] <a href="https://github.com/yasserbdj96/ashar">ashar</a><br>
 [✓] <a href="https://github.com/psf/requests">requests</a><br>
 [✓] <a href="https://github.com/yasserbdj96/hexor">hexor</a><br>
