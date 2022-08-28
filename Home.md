@@ -2,6 +2,8 @@
 <h2>hiphp for control php websites.</h2>
 <p>hiphp is BackDoor to control php based sites and hiphp can be controlled by sending commands, files and tokens to the site using http/https protocol. After copying HIPHP_HOLE_CODE and placing it in any php file on the target website, you will have permissions to enter it and read all files, delete, download and even upload new files to it. Hiphp also enables you to connect to ".onion" sites. Also, this back door is password protected.</p>
 
+Don't forget to star ⭐ this repository.
+
 [![Test on Ubuntu latest](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-linux.yml/badge.svg)](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-linux.yml)
 [![Test on Windows latest](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-win.yml/badge.svg)](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-win.yml)
 [![Test on MacOS latest](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-mac.yml/badge.svg)](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-mac.yml)
@@ -32,7 +34,7 @@
 * php
 
 <h2>Requirements:</h2>
-[✓] <a href="https://github.com/yasserbdj96/ashar">ashar</a><br>
+<!--[✓] <a href="https://github.com/yasserbdj96/ashar">ashar</a><br-->
 [✓] <a href="https://github.com/psf/requests">requests</a><br>
 [✓] <a href="https://github.com/yasserbdj96/hexor">hexor</a><br>
 [✓] <a href="https://github.com/yasserbdj96/biglibrary">biglibrary</a>
@@ -118,6 +120,26 @@
 >>> python3 run.py <KEY> <URL>
 ```
 
+<h2>Run with tools:</h2>
+
+```
+# run with hiphp_desktop tool:
+>>> git clone https://github.com/yasserbdj96/hiphp.git
+>>> cd hiphp
+>>> cp -r "hiphp" "tools/hiphp_desktop/"
+>>> cd tools/hiphp_desktop/
+>>> pip install -r requirements.txt
+>>> python3 main.py
+
+# run with hiphp_ftp tool:
+>>> git clone https://github.com/yasserbdj96/hiphp.git
+>>> cd hiphp
+>>> cp -r "hiphp" "tools/hiphp_ftp/"
+>>> cd tools/hiphp_ftp/
+>>> pip install -r requirements.txt
+>>> python3 main.py <KEY> <URL>
+```
+
 <h2>Script Usage:</h2>
 
 ```python
@@ -176,74 +198,73 @@ p1.cli()
 ```
 hiphp Commands :
 ════════════════
-         Command                    Description
-         -------                    -----------
-[OPTIONS]─────┐
-  ┌───────────┘
-  ├─> --help                        ─> # Display this help.
-  ├─> --help [ACTIONS]              ─> # Help for a specific command.
-  ├─> --geth                        ─> # Get the hole Code, "HIPHP_HOLE_CODE" It has the same purpose.
-  ├─> --phpinfo                     ─> # Some information about the server.
-  ├─> --cls                         ─> # Clear console.
-  ├─> --exit                        ─> # Exit this console.
-┌─┘
-└[ACTIONS]────┐
-  ┌───────────┘
-  ├─> --ls                          ─> # List information about the FILEs (the current directory by default).
-  ├─> Usage: --ls [OPTION] [PATH]
-  ├┬> Mandatory arguments to long options:
-  │├─> --ls                         ─> # Get a list of all files and folders from the current directory.
-  │├─> --ls [PATH]                  ─> # Get a list of all files and folders from a specified directory.
-  │├─> --ls -all                    ─> # Get a list of all files, folders and subfolders from the current directory.
-  │└─> --ls -all [PATH]             ─> # Get a list of all files, folders and subfolders from a specified directory.
-  ├─────────────────────────── ─ ─ ─
-  ├─> --cat                         ─> # Concatenate FILE to standard output.
-  ├─> Usage: --cat [FILE_PATH]
-  ├─────────────────────────── ─ ─ ─
-  ├─> --set                         ─> # Create a code that is always saved on during work.
-  ├─> Usage: --set [PHP_CODE]
-  ├─> You can return the initial value with "--dset".
-  ├─────────────────────────── ─ ─ ─
-  ├─> --rf                          ─> # Run code from file.
-  ├─> Usage: --rf [FILE_PATH] [VARIABLES]
-  ├┬> Mandatory arguments to long options:
-  │├─> --rf [FILE_PATH]             ─> # Run code from file.
-  │└─> --rf [FILE_PATH] [VARIABLES] ─> # Run code from file with variables, EX: --rf example.php var==1 var2==hello
-  ├─────────────────────────── ─ ─ ─
-  ├─> --up                          ─> # Upload a file.
-  ├─> Usage: --up [FILE_PATH] [PATH]
-  ├┬> Mandatory arguments to long options:
-  │├─> --up [FILE_PATH]             ─> # Upload a file to the current directory.
-  │└─> --up [FILE_PATH] [PATH]      ─> # Upload a file to a specified directory.
-  ├─────────────────────────── ─ ─ ─
-  ├─> --down                            ─> # download a file.
-  ├─> Usage: --down [-f/-d] [FILE/DIR_PATH] [OUT_PATH]
-  ├┬> Mandatory arguments to long options:
-  │├─> --down -f [FILE_PATH]            ─> # Download a file to the current directory.
-  │├─> --down -f [FILE_PATH] [OUT_PATH] ─> # Download file to a specified directory.
-  │├─> --down -d [DIR_PATH]             ─> # Download a folder to the current directory.
-  │├─> --down -d [DIR_PATH] [OUT_PATH]  ─> # Download folder to a specified directory.
-  │├─> --down -all                      ─> # Download all files to the current directory.
-  │└─> --down -all [OUT_PATH]           ─> # Download all files to a specified directory.
-  ├─────────────────────────── ─ ─ ─
-  ├─> --zip                        ─> # Compress a directory.
-  ├─> Usage: --zip [DIR_PATH]
-  ├┬> Mandatory arguments to long options:
-  │├─> --zip                       ─> # Compress the current directory.
-  │└─> --zip [DIR_PATH]            ─> # Compress a specific directory.
-  ├─────────────────────────── ─ ─ ─
-┌─┘
-└[ABOUT]─────┐
-  ┌──────────┘
-  ├─> --update                      ─> # check for updates.
-  ├─> --license                     ─> # This project license.
-  ├─> --about                       ─> # About this project.
-  .
-  .
-  .
+  Command                            Description
+  -------                            -----------
+[OPTIONS]
+
+  --help, help                       ─> # Display this help.
+  --help [ACTIONS], help [ACTIONS]   ─> # Help for a specific command.
+  --geth, geth                       ─> # Get the hole Code, "HIPHP_HOLE_CODE" It has the same purpose.
+  --phpinfo, phpinfo                 ─> # Some information about the server.
+  --cls, cls                         ─> # Clear console.
+  --exit, exit                       ─> # Exit this console.
+
+[ACTIONS]
+
+  --ls, ls                           ─> # List information about the FILEs (the current directory by default).
+  Usage: --ls [OPTION] [PATH], ls [OPTION] [PATH]
+  Mandatory arguments to long options:
+    --ls                             ─> # Get a list of all files and folders from the current directory.
+    --ls [PATH]                      ─> # Get a list of all files and folders from a specified directory.
+    --ls -all                        ─> # Get a list of all files, folders and subfolders from the current directory.
+    --ls -all [PATH]                 ─> # Get a list of all files, folders and subfolders from a specified directory.
+
+  --cat, cat                         ─> # Concatenate FILE to standard output.
+  Usage: --cat [FILE_PATH]
+
+  --set, set                         ─> # Create a code that is always saved on during work.
+  Usage: --set [PHP_CODE]
+  You can return the initial value with "--dset" or "dset".
+
+  --cd, cd                           ─> # Change directory.
+  Usage: --cd [PATH]
+
+  --rf, rf                           ─> # Run code from file.
+  Usage: --rf [FILE_PATH] [VARIABLES]
+  Mandatory arguments to long options:
+    --rf [FILE_PATH]                 ─> # Run code from file.
+    --rf [FILE_PATH] [VARIABLES]     ─> # Run code from file with variables, EX: --rf example.php var==hello
+  
+  --up, up                           ─> # Upload a file.
+  Usage: --up [FILE_PATH] [PATH]
+  Mandatory arguments to long options:
+    --up [FILE_PATH]                 ─> # Upload a file to the current directory.
+    --up [FILE_PATH] [PATH]          ─> # Upload a file to a specified directory.
+
+  --down, down                       ─> # download a file.
+  Usage: --down [-f/-d] [FILE/DIR_PATH] [OUT_PATH]
+  Mandatory arguments to long options:
+    --down -f [FILE_PATH]            ─> # Download a file to the current directory.
+    --down -f [FILE_PATH] [OUT_PATH] ─> # Download file to a specified directory.
+    --down -d [DIR_PATH]             ─> # Download a folder to the current directory.
+    --down -d [DIR_PATH] [OUT_PATH]  ─> # Download folder to a specified directory.
+    --down -all                      ─> # Download all files to the current directory.
+    --down -all [OUT_PATH]           ─> # Download all files to a specified directory.
+
+  --zip, zip                         ─> # Compress a directory.
+  Usage: --zip [DIR_PATH]
+  Mandatory arguments to long options:
+    --zip                            ─> # Compress the current directory.
+    --zip [DIR_PATH]                 ─> # Compress a specific directory.
+
+[ABOUT]
+
+  --update, update                   ─> # check for updates.
+  --license, license                 ─> # This project license.
+  --about, about                     ─> # About this project.
 ```
 
-<h2>HIPHP_HOLE_CODE:</h2>
+<h2>HIPHP_HOLE_CODE Example:</h2>
 <div align="center">
     <img src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/screenshot/HIPHP_HOLE_CODE.png" alt="hiphp by yasserbdj96">
 </div>
@@ -267,26 +288,38 @@ hiphp Commands :
     <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/screenshot/screenshot3.png">
         <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/screenshot/screenshot3.png" alt="hiphp by yasserbdj96">
     </a>
-    <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/scripts/hiphp_ftp/screenshot/screenshot.png">
-        <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/scripts/hiphp_ftp/screenshot/screenshot.png" alt="hiphp by yasserbdj96">
+    <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_ftp/screenshot/screenshot.png">
+        <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_ftp/screenshot/screenshot.png" alt="hiphp by yasserbdj96">
     </a>
-    <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/scripts/hiphp_desktop/screenshot/screenshot.png">
-        <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/scripts/hiphp_desktop/screenshot/screenshot.png" alt="hiphp by yasserbdj96">
+    <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_desktop/screenshot/screenshot.png">
+        <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_desktop/screenshot/screenshot.png" alt="hiphp by yasserbdj96">
     </a>
-    <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/scripts/hiphp_desktop/screenshot/screenshot1.png">
-        <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/scripts/hiphp_desktop/screenshot/screenshot1.png" alt="hiphp by yasserbdj96">
+    <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_desktop/screenshot/screenshot1.png">
+        <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_desktop/screenshot/screenshot1.png" alt="hiphp by yasserbdj96">
+    </a>
+    <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_desktop/screenshot/screenshot2.png">
+        <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_desktop/screenshot/screenshot2.png" alt="hiphp by yasserbdj96">
     </a>
 </div>
 
 <h2>Changelog History:</h2>
 
 ```
-## 0.2.23 [22-08-2022][Last Version]
+## 0.2.24 [01-09-2022][Last Version]
+ - Fix "hiphp --ftp"
+ - Add "--cd" command for Change directory.
+ - Update all commands from "--command" to "command" (You can use both).
+ - Update & fix bugs in "hiphp --dst".
+ - Update help menu.
+ - Bug fixes & performance improvements.
+
+## 0.2.23 [22-08-2022]
  - Fix the entry with uppercase and lowercase letters.
  - Add "--down" command for Download files & folders.
  - Add "--zip" command for Compress files & folders.
  - Update "--help" to "--help [ACTION]".
  - Update the help list and enable it to display help when something goes wrong.
+ - Bug fixes & performance improvements.
 
 ## 0.2.22 [20-08-2022]
  - Update some info on pypi.
@@ -405,5 +438,4 @@ hiphp Commands :
 - In order for the program to work well and without errors, HIPHP_HOLE_CODE must be placed at the top of the target file.<br>
 - The program will not work and it will show you a message stating that you are unable to connect to the site if you do not enter the correct path to the location of HIPHP_HOLE_CODE via the link.<br>
 - If you use hiphp on .onion sites, you must run tor services or tor browser.<br>
-- I AM NOT RESPONSIBLE HOW YOU USE MY TOOLS/PROGRAMS/PROJECTS. BE LEGAL AND NOT STUPID.<br>
-- Don't forget to star ⭐ this repository.
+- I AM NOT RESPONSIBLE HOW YOU USE MY TOOLS/PROGRAMS/PROJECTS. BE LEGAL AND NOT STUPID.
