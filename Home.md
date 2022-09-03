@@ -2,7 +2,7 @@
 <h2>hiphp for control php websites.</h2>
 <p>hiphp is BackDoor to control php based sites and hiphp can be controlled by sending commands, files and tokens to the site using http/https protocol. After copying HIPHP_HOLE_CODE and placing it in any php file on the target website, you will have permissions to enter it and read all files, delete, download and even upload new files to it. Hiphp also enables you to connect to ".onion" sites. Also, this back door is password protected.</p>
 
-Don't forget to star ⭐ this repository.
+
 
 [![Test on Ubuntu latest](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-linux.yml/badge.svg)](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-linux.yml)
 [![Test on Windows latest](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-win.yml/badge.svg)](https://github.com/yasserbdj96/hiphp/actions/workflows/python-app-on-win.yml)
@@ -16,6 +16,9 @@ Don't forget to star ⭐ this repository.
 [![Supported Versions](https://img.shields.io/pypi/pyversions/hiphp.svg)](https://pypi.org/project/hiphp) 
 [![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yasserbdj96.hiphp)](https://github.com/yasserbdj96/hiphp)
 [![Join the chat at https://gitter.im/yasserbdj96/hiphp](https://badges.gitter.im/yasserbdj96/hiphp.svg)](https://gitter.im/yasserbdj96/hiphp?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+Don't forget to star ⭐ this repository.
+
 
 <!--h2>How hiphp works?</h2>
 <div align="center">
@@ -32,7 +35,8 @@ Don't forget to star ⭐ this repository.
 <h2>All languages used in this project:</h2>
 * Python3<br>
 * PHP<br>
-* Shell (bash)<br>
+* Shell (Bash)<br>
+* Shell (Batch)<br>
 * JavaScript<br>
 * CSS<br>
 * HTML
@@ -49,91 +53,109 @@ Don't forget to star ⭐ this repository.
 [✓] <a href="https://github.com/yasserbdj96/hexor">hexor</a><br>
 [✓] <a href="https://github.com/yasserbdj96/biglibrary">biglibrary</a>
 
+<h2>Other Requirements:</h2>
+[✓] <a href="">tk</a><br>
+[✓] <a href="https://github.com/ChrisKnott/Eel">eel</a>
+
 <h2>Supported Distributions:</h2>
 
-| Distribution     | Version Check | Python Test Version       | Supported | Status    | Everything works |
-| :--------------: | :-----------: | :-----------------------: | :-------: | :-------: | :--------------: |
-| Ubuntu           | 20.04.4       | 3.6, 3.7, 3.8, 3.9, 3.10  | Yes       | Working   | Yes              |
-| Windwos          | 10.0.20348    | 3.6, 3.7, 3.8, 3.9, 3.10  | Yes       | Working   | Yes              |
-| MacOS            | 11.6.6        | 3.6, 3.7, 3.8, 3.9, 3.10  | Yes       | Working   | Yes              |
-| Android (termux) | 10 (0.118.0)  | 3.6, 3.7, 3.8, 3.9, 3.10  | Yes       | Working   | Yes              |
-| Android (nethunter)| 10 (2022.3) | 3.6, 3.7, 3.8, 3.9, 3.10  | Yes       | Working   | Yes              |
+| Distribution     | Version Check | Python Test Version       | Supported | Everything works |
+| :--------------: | :-----------: | :-----------------------: | :-------: | :--------------: |
+| Ubuntu           | Last version  | 3.6 --> 3.10              | ✓         | ✓               |
+| Windwos          | Last version  | 3.6 --> 3.10              | ✓         | ✓               |
+| MacOS            | Last version  | 3.6 --> 3.10              | ✓         | ✗               |
+| Android-termux   | Last version  | 3.6 --> 3.10              | ✓         | ✓               |
+| Nethunter        | Last version  | 3.6 --> 3.10              | ✓         | ✓               |
 
 <h2>Docker pull,build & run:</h2>
 
 ```bash
-# pull:
+# Pull:
 >>> docker pull yasserbdj96/hiphp:latest
 
-# build:
+# Build:
 >>> docker build -t docker.io/yasserbdj96/hiphp:latest .
 
-# run:
+# Run:
 >>> docker run -e KEY="<KEY>" -e URL="<URL>" -i -t docker.io/yasserbdj96/hiphp:latest
 ```
 
-<h2>Github Packages pull,build & run:</h2>
+<h2>Docker & Github Packages pull,build & run:</h2>
 
 ```bash
-# pull:
+# Pull:
 >>> docker pull ghcr.io/yasserbdj96/hiphp:latest
 
-# build:
+# Build:
 >>> docker build -t ghcr.io/yasserbdj96/hiphp:latest .
 
-# run:
+# Run:
 >>> docker run -e KEY="<KEY>" -e URL="<URL>" -i -t ghcr.io/yasserbdj96/hiphp:latest
 ```
 
 <h2>Python Package Installation:</h2>
 
-```
-# install from pypi:
+```bash
+# Install from pypi:
 >>> pip install hiphp
 # OR
 >>> python -m pip install hiphp
 
-# local install:
+# Local install:
 >>> git clone https://github.com/yasserbdj96/hiphp.git
 >>> cd hiphp
 >>> sudo python setup.py install
 
-# uninstall:
+# Uninstall:
 >>> pip uninstall hiphp
 ```
 
 <h2>Ubuntu Installation:</h2>
 
-```
-# install:
+```bash
+# Install:
 >>> git clone https://github.com/yasserbdj96/hiphp.git
 >>> pip install -r hiphp/requirements.txt
 >>> cd hiphp/install
 >>> bash install.sh -i
 >>> hiphp
 
-# update:
+# Update:
 >>> cd hiphp/install
 >>> bash install.sh -up
 
-# uninstall:
+# Usage:
+>>> hiphp [OPTION]
+>>> hiphp --help                # hiphp cli help.
+>>> hiphp --geth [KEY] [URL]    # Get the hole Code.
+>>> hiphp [KEY] [URL]           # Connect to the victim's website.
+>>> hiphp --ftp [KEY] [URL]     # Run hiphp as GUI with 'tools/hiphp_ftp' script.
+>>> hiphp --dst                 # Run hiphp as GUI with 'tools/hiphp_desktop' script.
+
+# Uninstall:
 >>> cd hiphp/install
 >>> bash install.sh -u
 ```
 
 <h2>Run without installation:</h2>
 
-```
+```bash
 >>> git clone https://github.com/yasserbdj96/hiphp.git
 >>> cd hiphp
 >>> pip install -r requirements.txt
+
+# default run on any os:
 >>> python3 run.py <KEY> <URL>
+
+# In case you encounter some errors on Windows os:
+## In this case the python must be installed to path.
+>>> run.bat <KEY> <URL>
 ```
 
 <h2>Run with tools:</h2>
 
-```
-# run with hiphp_desktop tool:
+```bash
+# Run with hiphp_desktop tool:
 >>> git clone https://github.com/yasserbdj96/hiphp.git
 >>> cd hiphp
 >>> cp -r "hiphp" "tools/hiphp_desktop/"
@@ -155,7 +177,7 @@ Don't forget to star ⭐ this repository.
 ```python
 from hiphp import *
 
-# connect:
+# Connect:
 p1=hiphp(key="<KEY>",url="<URL>")
 ```
 
@@ -165,7 +187,7 @@ p1=hiphp(key="<KEY>",url="<URL>")
 #START{
 from hiphp import *
 
-# connect:
+# Connect:
 p1=hiphp(key="123",url="http://127.0.0.1/index.php")#Default: retu=False.
 #p1=hiphp(key="123",url="http://kfdjlkgjflkgjdfkjgkfdjgkjdfkgjk.onion/index.php")
 #p1=hiphp(key="123",url="https://google.com/index.php")
@@ -298,6 +320,9 @@ hiphp Commands :
     <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/screenshot/screenshot3.png">
         <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/screenshot/screenshot3.png" alt="hiphp by yasserbdj96">
     </a>
+    <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/screenshot/screenshot4.png">
+        <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/screenshot/screenshot4.png" alt="hiphp by yasserbdj96">
+    </a>
     <a href="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_ftp/screenshot/screenshot.png">
         <img height="100" src="https://raw.githubusercontent.com/yasserbdj96/hiphp/main/tools/hiphp_ftp/screenshot/screenshot.png" alt="hiphp by yasserbdj96">
     </a>
@@ -315,7 +340,12 @@ hiphp Commands :
 <h2>Changelog History:</h2>
 
 ```
-## 0.2.24 [28-08-2022][Last Version]
+## 0.2.25 [03-09-2022][Last Version]
+ - Fix "--down" command on windows os.
+ - Color correction in the command line interface on windows os.
+ - Bug fixes & performance improvements.
+
+## 0.2.24 [28-08-2022]
  - Fix "hiphp --ftp"
  - Add "--cd" command for Change directory.
  - Update all commands from "--command" to "command" (You can use both).
